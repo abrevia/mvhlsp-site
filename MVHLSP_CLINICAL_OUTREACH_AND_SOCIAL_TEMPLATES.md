@@ -12,7 +12,7 @@ In accordance with MVHLSP's core operational mantra:
 All outreach copy adheres to these strict rules:
 1. **Direct Launch URLs Only:** Direct links point exclusively to `https://mvhlsp.site/dashboard` (the zero-friction WebRTC launch console) or `https://mvhlsp.site` (agency overview).
 2. **Zero Phone Hardware Clutter:** No personal TextNow numbers or unrouted telephone switchboards are mentioned. Encounters launch directly in the browser across all hospital desktops, laptops, triage tablets, and smartphones.
-3. **Transparent Clinical Positioning:** Emphasizes $1.48/minute exact-second billing ($0.0247/sec), zero monthly minimums, zero contracts, and 100% HIPAA/CMS/ACA §1557 compliance.
+3. **Transparent Clinical Positioning:** Emphasizes $1.65/minute exact-second billing ($0.0275/sec), zero monthly minimums, zero contracts, and 100% HIPAA/CMS/ACA §1557 compliance.
 
 ---
 
@@ -21,7 +21,7 @@ All outreach copy adheres to these strict rules:
 ### Template A: The Instant Clinical Encounter (Primary Cold Outreach)
 **Target:** Clinic Managers, Medical Directors, Nursing Supervisors, Practice Administrators  
 **Subject:** Instant Medical Spanish interpreter access for {{Clinic_Name}}  
-**Preview:** Pay-as-you-go ($1.48/min), zero contracts, launch from any browser in seconds.
+**Preview:** Pay-as-you-go ($1.65/min), zero contracts, launch from any browser in seconds.
 
 ```text
 Subject: Instant Medical Spanish interpreter access for {{Clinic_Name}}
@@ -33,7 +33,7 @@ Many outpatient clinic managers tell us their biggest headache with legacy langu
 At MVHLSP (Mountain Valley Healthcare Language Service Provider), we operate on a streamlined, clinical-first model:
 
 1. Certified Medical Spanish: 1,000+ certified human interpreters trained in HIPAA, CMS fraud/waste/abuse rules, and regional Spanish dialects.
-2. Exact-Second Billing: A flat $1.48/minute metered strictly to the second ($0.0247/sec). Zero monthly retainers, zero upfront fees, and zero contract lock-ins.
+2. Exact-Second Billing: A flat $1.65/minute metered strictly to the second ($0.0275/sec). Zero monthly retainers, zero upfront fees, and zero contract lock-ins.
 3. Instant Browser Launch: Zero software installation. Triage nurses and physicians launch live audio (OPI) or video (VRI) encounters in seconds from any clinic laptop, workstation, or iPad.
 
 We invite your clinical team to test an instant encounter on your next Spanish-speaking patient visit:
@@ -94,7 +94,7 @@ Desk: info@mvhlsp.site | Portal: https://mvhlsp.site
 ### Template C: The Statutory Compliance & BAA Defense (For Compliance Officers)
 **Target:** Compliance Officers, Risk Managers, Title VI / Section 1557 Coordinators  
 **Subject:** Section 1557 Compliance & Medical Spanish Language Access — {{Clinic_Name}}  
-**Preview:** Turnkey HIPAA BAA defense and certified medical interpretation at $1.48/min.
+**Preview:** Turnkey HIPAA BAA defense and certified medical interpretation at $1.65/min.
 
 ```text
 Subject: Section 1557 Compliance & Medical Spanish Language Access — {{Clinic_Name}}
@@ -107,7 +107,7 @@ MVHLSP (Mountain Valley Healthcare Language Service Provider) provides healthcar
 
 • Fully Qualified Human Interpreters: Trained and credentialed in specialized clinical terminology, HIPAA privacy, and CMS fraud/abuse standards.
 • Pre-Executed Healthcare BAA: Compliant with 45 CFR § 164.504(e) under Conduit & Zero-Data-Trace (ZDT) transient WebRTC protocols.
-• Transparent Pay-As-You-Go Billing: Flat $1.48 per minute, metered to the exact second. Zero monthly minimums and zero platform subscriptions.
+• Transparent Pay-As-You-Go Billing: Flat $1.65 per minute, metered to the exact second. Zero monthly minimums and zero platform subscriptions.
 • Clean Compliance Records: Encounter reference tracking built for state Medicaid and federal reimbursement audits.
 
 You can review our institutional compliance terms and inspect our live dispatch console here:
@@ -141,7 +141,7 @@ I noticed your extensive background advising independent medical practices and c
 
 Many practice administrators are actively looking to eliminate overpriced language contracts—locked into $2,000/month retainers or paying $3.00+/minute for general call-center interpreters who struggle with medical accuracy.
 
-Through MVHLSP (Mountain Valley Healthcare Language Service Provider), we provide clinics with dedicated, certified Medical Spanish human interpreters at a flat $1.48/minute (metered by the second), with zero contracts and zero minimums.
+Through MVHLSP (Mountain Valley Healthcare Language Service Provider), we provide clinics with dedicated, certified Medical Spanish human interpreters at a flat $1.65/minute (metered by the second), with zero contracts and zero minimums.
 
 We partner with independent healthcare advisors on a 10% Perpetual Monthly Revenue-Share Model:
 • When you introduce an outpatient clinic or surgery center that uses our service, you earn $0.15 per billable minute (10% of gross billing) every month for the lifetime of that account.
@@ -174,7 +174,7 @@ Healthcare providers don't need generalist call centers or rigid $3,000/month re
 They need certified medical Spanish human interpreters who understand:
 1. Regional dialects, colloquialisms, and cultural idioms.
 2. Trauma-informed care when a vulnerable patient is terrified.
-3. True exact-second billing ($1.48/min) that respects practice margins.
+3. True exact-second billing ($1.65/min) that respects practice margins.
 
 We built MVHLSP to give healthcare teams an instant, browser-based clinical dispatch console with zero downloads, zero contracts, and zero friction.
 
@@ -193,7 +193,7 @@ Learn more: https://mvhlsp.site
 Tired of $300/mo minimums and rigid contracts for hospital language lines? 
 
 MVHLSP provides instant Medical Spanish human interpretation:
-• $1.48/min metered to the exact second ($0.0247/sec)
+• $1.65/min metered to the exact second ($0.0275/sec)
 • Zero contracts or setup fees
 • Instant browser launch on any clinic laptop or tablet
 
